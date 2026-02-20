@@ -1,0 +1,86 @@
+/* تنسيق عام للصفحة */
+body {
+    font-family: "Tahoma", Arial, sans-serif;
+    background: linear-gradient(to bottom, #0a9396, #97ffea);
+    margin: 0;
+    padding: 40px;
+    direction: rtl;
+}
+
+/* Type Selector: تنسيق العنوان الرئيسي */
+h1 {
+    text-align: center;
+    color: #ffd166;
+    font-size: 60px;
+    font-family: "Tahoma", Arial, sans-serif;
+    font-weight: bold;
+    margin-bottom: 50px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+/* تنسيق العنوان الفرعي */
+h2 {
+    font-size: 35px;
+    font-family: "Tahoma", Arial, sans-serif;
+    color: #006400;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+/* Type Selector: جميع الفقرات */
+p {
+    font-size: 25px;
+    font-family: "Tahoma", Arial, sans-serif;
+    line-height: 1.9;
+    color: #006400;
+    background-color: rgba(255, 255, 255, 0.4);
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+/* Class Selector: فقرة مميزة */
+.highlight {
+    font-style: italic;
+}
+
+/* ID Selector: جملة واحدة فقط */
+#quote {
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    background-color: transparent;
+    color: #fac444;
+    text-decoration: underline;
+}
+
+/* تمييز كلمة */
+mark {
+    background-color: #ffd166;
+    color: #006400;
+    padding: 3px 6px;
+    border-radius: 6px;
+}
+
+/* تنسيق الصور */
+.images {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin: 30px 0;
+}
+
+.images img {
+    width: 450px;
+    height: 300px;
+    border-radius: 20px;
+    border: 6px solid #ffd166;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    transition: transform 0.4s ease;
+    object-fit: cover;
+}
+
+.images img:hover {
+    transform: scale(1.07);
+}
